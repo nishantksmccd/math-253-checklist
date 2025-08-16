@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calc III Study Checklist</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f8f9fa;
+      color: #212529;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    h2 {
+      margin-top: 20px;
+      color: #0d6efd;
+    }
+    .section {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Calc III Study Checklist</h1>
+
+  <div class="section">
+    <h2>Midterm 1 — Ch. 9: Multivariable & Vector Functions</h2>
+    <label><input type="checkbox"> Ch. 39 – Plane Vectors (dot product, projections)</label>
+    <label><input type="checkbox"> Ch. 50 – Space Vectors (cross product, lines & planes)</label>
+    <label><input type="checkbox"> Ch. 51 – Surfaces & Curves in Space (quadric surfaces, tangent planes)</label>
+    <label><input type="checkbox"> Optional – Ch. 37 Parametric Curves</label>
+    <label><input type="checkbox"> Optional – Ch. 41 Polar Coordinates</label>
+    <label><input type="checkbox"> Optional – Ch. 40 Curvilinear Motion, Ch. 38 Curvature</label>
+  </div>
+
+  <div class="section">
+    <h2>Midterm 2 — Ch. 10: Derivatives of Multivariable Functions</h2>
+    <label><input type="checkbox"> Ch. 48 – Partial Derivatives (first & higher partials)</label>
+    <label><input type="checkbox"> Ch. 49 – Total Differential, Differentiability, Chain Rules</label>
+    <label><input type="checkbox"> Ch. 52 – Directional Derivatives & Extrema (gradient, optimization)</label>
+    <label><input type="checkbox"> From Ch. 51 – Tangent planes</label>
+  </div>
+
+  <div class="section">
+    <h2>Midterm 3 — Ch. 11: Multiple Integrals</h2>
+    <label><input type="checkbox"> Ch. 54 – Double & Iterated Integrals</label>
+    <label><input type="checkbox"> Ch. 56 – Applications: Volume & Surface Area</label>
+    <label><input type="checkbox"> Ch. 57 – Triple Integrals (Cartesian, cylindrical, spherical)</label>
+    <label><input type="checkbox"> Ch. 55 – Centroids & Moments of Inertia</label>
+    <label><input type="checkbox"> Ch. 58 – Masses of Variable Density</label>
+    <label><input type="checkbox"> From Ch. 41 – Polar coordinates for double integrals</label>
+  </div>
+
+  <div class="section">
+    <h2>Midterm 4 — Ch. 12: Vector Calculus</h2>
+    <label><input type="checkbox"> Ch. 53 – Gradient, Divergence, Curl</label>
+    <label><input type="checkbox"> Ch. 53 – Line integrals, conservative fields</label>
+    <label><input type="checkbox"> Ch. 53 – Surface & flux integrals</label>
+    <label><input type="checkbox"> Ch. 53 – Green’s Theorem</label>
+    <label><input type="checkbox"> Ch. 53 – Stokes’ Theorem</label>
+    <label><input type="checkbox"> Ch. 53 – Divergence Theorem</label>
+    <label><input type="checkbox"> Revisit Ch. 50–51 for surfaces/curves setup</label>
+  </div>
+
+  <script>
+    // Save checkbox states to localStorage
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.checked = localStorage.getItem(cb.nextSibling.textContent.trim()) === 'true';
+      cb.addEventListener('change', () => {
+        localStorage.setItem(cb.nextSibling.textContent.trim(), cb.checked);
+      });
+    });
+  </script>
+</body>
+</html>
